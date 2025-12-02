@@ -1,0 +1,11 @@
+export { default as Hero } from "./Hero";
+export { default as Pain } from "./Pain";
+export { default as Benefits } from "./Benefits";
+export { default as Modules } from "./Modules";
+export { default as About } from "./About";
+export { default as Testimonials } from "./Testimonials";
+export { default as Bonus } from "./Bonus";
+export { default as Guarantee } from "./Guarantee";
+export { default as Pricing } from "./Pricing";
+export { default as FAQ } from "./FAQ";
+export { default as FinalCTA } from "./FinalCTA";

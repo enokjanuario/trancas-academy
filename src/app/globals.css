@@ -1,0 +1,80 @@
+@import url('https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;500;600;700&family=Poppins:wght@300;400;500;600;700&display=swap');
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  font-family: 'Poppins', sans-serif;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+h1, h2, h3, h4, h5, h6 {
+  font-family: 'Playfair Display', serif;
+}
+
+@layer components {
+  .btn {
+    @apply inline-flex items-center justify-center gap-2 px-6 py-3 font-semibold text-center rounded-xl transition-all duration-300 cursor-pointer border-2 border-transparent;
+  }
+
+  .btn-primary {
+    @apply bg-gradient-to-r from-primary to-primary-light text-white shadow-md hover:-translate-y-0.5 hover:shadow-lg;
+  }
+
+  .btn-secondary {
+    @apply bg-transparent text-primary border-primary hover:bg-primary hover:text-white;
+  }
+
+  .btn-lg {
+    @apply px-8 py-4 text-lg;
+  }
+
+  .btn-xl {
+    @apply px-12 py-4 text-xl;
+  }
+
+  .section-badge {
+    @apply inline-block px-4 py-1 bg-secondary text-gray-900 text-sm font-semibold rounded-full mb-4 uppercase tracking-wide;
+  }
+
+  .gradient-hero {
+    background: linear-gradient(135deg, #2d1810 0%, #4a2c1a 50%, #1a0f08 100%);
+  }
+
+  .animate-pulse-custom {
+    animation: pulse-custom 2s infinite;
+  }
+
+  @keyframes pulse-custom {
+    0%, 100% {
+      box-shadow: 0 0 0 0 rgba(139, 69, 19, 0.4);
+    }
+    50% {
+      box-shadow: 0 0 0 15px rgba(139, 69, 19, 0);
+    }
+  }
+}
+
+/* Scrollbar customizada */
+::-webkit-scrollbar {
+  width: 10px;
+}
+
+::-webkit-scrollbar-track {
+  background: #f1f1f1;
+}
+
+::-webkit-scrollbar-thumb {
+  background: #8B4513;
+  border-radius: 5px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: #6B3410;
+}
